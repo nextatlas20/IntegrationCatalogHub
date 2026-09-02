@@ -1,0 +1,6 @@
+{
+  "integration_id": "orion-telemetry",
+  "version": "2.4.0",
+  "auth_type": "oauth2",
+  "review_status": "approved"
+}
