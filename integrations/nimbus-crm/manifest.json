@@ -1,0 +1,6 @@
+{
+  "integration_id": "nimbus-crm",
+  "version": "1.7.2",
+  "auth_type": "api_key",
+  "review_status": "approved"
+}
