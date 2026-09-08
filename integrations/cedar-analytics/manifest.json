@@ -1,0 +1,6 @@
+{
+  "integration_id": "cedar-analytics",
+  "version": "2.0.0",
+  "auth_type": "oauth2",
+  "review_status": "approved"
+}
